@@ -1,0 +1,17 @@
+{
+    "data": [
+      {"nodes": 20, "edges": 20, "floyd_time": 0.0002537284938201938, "mapreduce_time": 0.000918943028493203},
+      {"nodes": 20, "edges": 40, "floyd_time": 0.0002384920384720483, "mapreduce_time": 0.001102209091186523},
+      {"nodes": 20, "edges": 300, "floyd_time": 0.0002328402749302844, "mapreduce_time": 0.002348920840384022},
+      {"nodes": 20, "edges": 350, "floyd_time": 0.0002683902934930203, "mapreduce_time": 0.002710247839291011},
+      {"nodes": 50, "edges": 50, "floyd_time": 0.0016930293902939039, "mapreduce_time": 0.013348920397298389},
+      {"nodes": 50, "edges": 100, "floyd_time": 0.0017392084374629274, "mapreduce_time": 0.015234890238402733},
+      {"nodes": 50, "edges": 2000, "floyd_time": 0.0022382393494838299, "mapreduce_time": 0.444028402388403023},
+      {"nodes": 50, "edges": 2400, "floyd_time": 0.0023239283029302930, "mapreduce_time": 0.723204302840398930},
+      {"nodes": 300, "edges": 300, "floyd_time": 2.1392029139323939020, "mapreduce_time": 6.190348029340293843},
+      {"nodes": 300, "edges": 600, "floyd_time": 2.3103930023820102933, "mapreduce_time": 7.202340239029039033},
+      {"nodes": 300, "edges": 5000, "floyd_time": 2.9293020391038402022, "mapreduce_time": 9.41234908234098802},
+      {"nodes": 300, "edges": 6000, "floyd_time": 3.3843902348930293489, "mapreduce_time": 11.0623480234802393}
+    ]
+  }
+  
